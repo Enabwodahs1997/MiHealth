@@ -54,26 +54,58 @@ nav {
 .behealthy {
     background-image: url('images/Food.jpg');
     background-size: cover;
+    background-position: center;
     width: 30%;
     height: 300px;
-    color: #ffffff;
     position: relative;
+}
+.behealthy span {
+    position: absolute; 
+    bottom: 0;
+    right: 0;
+    background-color: rgba(255, 99, 71, 0.85);
+    color: #ffffff;
+    padding: 15px;
+    width: 30%;
+    box-sizing: border-box;
 }
 .behealthy2 {
-    background-image: url('images/Food.jpg');
+    background-image: url('images/food2.jpg');
     background-size: cover;
     width: 30%;
     height: 300px;
     color: rgb(255, 255, 255);
     position: relative;
+    text-align: left;
+}
+.behealthy2 span {
+    position: absolute; 
+    bottom: 0;
+    right: 0;
+    background-color: rgba(255, 99, 71, 0.85);
+    color: #ffffff;
+    padding: 15px;
+    width: 30%;
+    box-sizing: border-box;
 }
 .behealthy3 {
-    background-image: url('images/Food.jpg');
+    background-image: url('images/food3.jpg');
     background-size: cover;
     width: 30%;
     height: 300px;
     color: rgb(255, 255, 255);
     position: relative;
+    text-align: left;
+}
+.behealthy3 span {
+    position: absolute; 
+    bottom: 0;
+    right: 0;
+    background-color: rgba(255, 99, 71, 0.85);
+    color: #ffffff;
+    padding: 15px;
+    width: 30%;
+    box-sizing: border-box;
 }
 [span] {
     position: absolute;
