@@ -1,0 +1,82 @@
+body {
+    padding: 0%;
+    margin: 2%;
+    background-color: rgb(255, 255, 255);
+}
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.container {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    margin: 0 auto;
+ }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+ }
+.logo img {
+    height: 50px;
+    width: 200px;
+}
+.hero {
+    padding: 2%;
+    margin: 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(128, 128, 128);
+    position: relative;
+    }
+.extra {
+    position: relative; 
+    top: 10px;
+    left: 10px;
+    }
+.details {
+    position: absolute;
+    top: 100px;
+    padding-inline-start: 150px;
+    color: rgb(0, 0, 0);
+}
+.collection {
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+}
+.behealthy {
+    background-image: url('images/Food.jpg');
+    background-size: cover;
+    width: 30%;
+    height: 300px;
+    color: #ffffff;
+    position: relative;
+}
+.behealthy2 {
+    background-image: url('images/Food.jpg');
+    background-size: cover;
+    width: 30%;
+    height: 300px;
+    color: rgb(255, 255, 255);
+    position: relative;
+}
+.behealthy3 {
+    background-image: url('images/Food.jpg');
+    background-size: cover;
+    width: 30%;
+    height: 300px;
+    color: rgb(255, 255, 255);
+    position: relative;
+}
+[span] {
+    position: absolute;
+    bottom: 60px;
+    right: 10px;
+}
